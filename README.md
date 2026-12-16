@@ -354,17 +354,30 @@ A feature shown in the target architecture or UI design is not necessarily fully
 
 ---
 
-## HMI Screenshots
+## Screenshots
 
-<p align="center">
-  <img src="work.png" alt="WORK — Job Execution" width="800" />
-  <br /><br />
-  <img src="safety.png" alt="SAFETY — Hazard Monitoring" width="800" />
-  <br /><br />
-  <img src="machine.png" alt="MACHINE — Equipment Health" width="800" />
-  <br /><br />
-  <img src="drive.png" alt="DRIVE — Primary Operating View" width="800" />
-</p>
+<table width="100%" border="1" cellpadding="8" cellspacing="0">
+  <tr>
+    <td width="50%" align="center">
+      <h3>Drive</h3>
+      <img src="drive.png" alt="Drive — Primary Operating View" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <h3>Work</h3>
+      <img src="work.png" alt="Work — Job Execution" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <h3>Machine</h3>
+      <img src="machine.png" alt="Machine — Equipment Health" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <h3>Safety</h3>
+      <img src="safety.png" alt="Safety — Hazard Monitoring" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
