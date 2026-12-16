@@ -796,18 +796,6 @@ A feature appearing in the architecture, route map, or UI design does not prove 
 - [ ] Validate touch targets and readability on target display hardware.
 - [ ] Conduct operator usability and safety reviews.
 
----
-
-## Team and Contributions
-
-CAT OperatorIQ is a team project. The repository and application should be credited to the project team.
-
-When describing individual contributions in a resume, portfolio, or interview, identify the modules and implementation work personally completed. Do not claim sole authorship of the complete platform unless that is accurate.
-
-**Repository:** https://github.com/FarhanaazRS/CAT_OperatorIQ
-
----
-
 ## Disclaimer
 
 CAT OperatorIQ is a software prototype and decision-support concept. It is not a certified vehicle control system, collision-avoidance system, emergency protection system, or substitute for manufacturer instructions, trained operator judgment, or site safety procedures. Any real-world deployment would require extensive engineering validation, cybersecurity review, human-factors evaluation, and applicable regulatory and safety certification.
